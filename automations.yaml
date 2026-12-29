@@ -1,0 +1,2281 @@
+- id: bcdcec0d-d4dd-4308-82ad-dae99c2a204f
+  alias: piano light switch 1 short_release
+  description: piano light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 51be2d4a-005e-4e3f-b1ae-15b2728be06f
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+- id: 492506b3-5940-41c6-94ae-ae5c8cb3f9be
+  alias: piano light switch 1 long_release
+  description: piano light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 39d048b6-3f98-4ce5-aff4-be678d624af0
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+- id: d41b3641-c6de-4807-b335-9badec4953d5
+  alias: piano light switch 4 short_release
+  description: piano light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 35d30ef6-ba17-4d9e-9f3a-e2ef868df01a
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+- id: a374b079-1d1a-4bde-b14f-6ebff223f567
+  alias: piano light switch 4 long_release
+  description: piano light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 5b074dc8-a56c-47f8-a22e-07c8c2dd241c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+- id: 93bada7b-e643-4ca0-a4a9-143a868cb58f
+  alias: piano light switch 2 short_release
+  description: piano light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 844a77c4-d3f3-4f15-a3ff-7d0342cce796
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+- id: f90b50bc-a111-43e1-98f0-1843aacedf1b
+  alias: piano light switch 2 long_release
+  description: piano light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 49cc4f86-e58b-4df5-9a16-3b0eaee1a9ff
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+- id: 4fe00de6-d6cc-43a9-834a-f2586d2b7dfe
+  alias: piano light switch 3 short_release
+  description: piano light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 20be01a9-f6b5-4ed3-8710-30dad5b92d1b
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+- id: 2c8d4dc5-b28e-434a-9ba8-0f0ef5714782
+  alias: piano light switch 3 long_release
+  description: piano light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 4de0beb1-e16b-4be5-9a1b-91d059d6fc9b
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e2d24fbe4507f8e0a0fa9850bd8a6fd5
+- id: b6f17e7a-c842-48a2-8847-aaf541d9a4a0
+  alias: office, theatre light switch 1 short_release
+  description: office, theatre light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: cbb98634a50f842ae1b4158c8661c7c3
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 9d330268-6b31-4839-b73b-025afcfbfb1c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cbb98634a50f842ae1b4158c8661c7c3
+- id: 17cc746b-ca4f-4c94-a653-5cd496667a88
+  alias: office, theatre light switch 1 long_release
+  description: office, theatre light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: cbb98634a50f842ae1b4158c8661c7c3
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: c2c6b11c-41d0-4fe5-a6f9-28ad255ae796
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cbb98634a50f842ae1b4158c8661c7c3
+- id: ff37bf41-d9cc-434f-92e8-102b876e28aa
+  alias: office, theatre light switch 4 short_release
+  description: office, theatre light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: cbb98634a50f842ae1b4158c8661c7c3
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 70f3bd45-acd8-4fd9-acb7-84f05660f809
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cbb98634a50f842ae1b4158c8661c7c3
+- id: 54ca839d-0208-4de3-b332-75152fb39d25
+  alias: office, theatre light switch 4 long_release
+  description: office, theatre light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: cbb98634a50f842ae1b4158c8661c7c3
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 9aa84222-c3a8-4607-a4b5-108b2c1c1263
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cbb98634a50f842ae1b4158c8661c7c3
+- id: c2b68cd3-c156-4b83-bec0-59e8fe126fa1
+  alias: office, theatre light switch 2 short_release
+  description: office, theatre light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: cbb98634a50f842ae1b4158c8661c7c3
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 28882677-6f95-457d-a380-42bcfc88a5a2
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cbb98634a50f842ae1b4158c8661c7c3
+- id: e3ee12d2-dd0a-4e9e-a2f9-7ee8b8e5be18
+  alias: office, theatre light switch 2 long_release
+  description: office, theatre light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: cbb98634a50f842ae1b4158c8661c7c3
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 85849e1a-d983-4ec6-9429-ae9e5d22dfb3
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cbb98634a50f842ae1b4158c8661c7c3
+- id: a635e130-4ca2-4003-900a-ae98eab6c990
+  alias: office, theatre light switch 3 short_release
+  description: office, theatre light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: cbb98634a50f842ae1b4158c8661c7c3
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 36d512f8-67b2-41d8-8220-73570b4b8809
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cbb98634a50f842ae1b4158c8661c7c3
+- id: 2fdabff9-dd61-46ef-ac64-2e27ddf6030d
+  alias: office, theatre light switch 3 long_release
+  description: office, theatre light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: cbb98634a50f842ae1b4158c8661c7c3
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 617fd550-1d1f-4aa4-b542-98e229862271
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cbb98634a50f842ae1b4158c8661c7c3
+- id: e1e22b43-26bb-45a7-882a-68a74d32ffb7
+  alias: bedroom light switch 1 short_release
+  description: bedroom light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 4ff28d0dadf426e5d56b2414dfa43ae9
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: c1369612-4903-4681-8a5a-f2d0912b9ca9
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 4ff28d0dadf426e5d56b2414dfa43ae9
+- id: 7a66f4a2-f024-465e-8420-ea560e63081a
+  alias: bedroom light switch 1 long_release
+  description: bedroom light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 4ff28d0dadf426e5d56b2414dfa43ae9
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 279a1b3d-b6c8-47d7-a365-1b305a47b82c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 4ff28d0dadf426e5d56b2414dfa43ae9
+- id: 2fb0f04c-a36d-43d7-92fa-6ba58aad4199
+  alias: bedroom light switch 4 short_release
+  description: bedroom light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 4ff28d0dadf426e5d56b2414dfa43ae9
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: e8e43680-7333-43c7-b7cf-55fe563e31ee
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 4ff28d0dadf426e5d56b2414dfa43ae9
+- id: 4df500fc-9222-4e06-88d0-154c880fb059
+  alias: bedroom light switch 4 long_release
+  description: bedroom light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 4ff28d0dadf426e5d56b2414dfa43ae9
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: f4fa6f8a-3fa7-4a0b-84bd-a5e60947a0bc
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 4ff28d0dadf426e5d56b2414dfa43ae9
+- id: 83498c19-d818-4a8b-8166-fec4183e0396
+  alias: bedroom light switch 2 short_release
+  description: bedroom light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 4ff28d0dadf426e5d56b2414dfa43ae9
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 7aada75d-38f3-4df1-b624-8bad2c6fd8c4
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 4ff28d0dadf426e5d56b2414dfa43ae9
+- id: f5bc5ddd-9939-4a0e-adc8-ec4083bb5e0a
+  alias: bedroom light switch 2 long_release
+  description: bedroom light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 4ff28d0dadf426e5d56b2414dfa43ae9
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 1bab0005-7b2b-485f-a958-d82e6d022a9c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 4ff28d0dadf426e5d56b2414dfa43ae9
+- id: 3d093052-c18f-40c7-a9ee-af5dd8172d0e
+  alias: bedroom light switch 3 short_release
+  description: bedroom light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 4ff28d0dadf426e5d56b2414dfa43ae9
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 249db6bf-e660-4e36-ac62-44707cb0276f
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 4ff28d0dadf426e5d56b2414dfa43ae9
+- id: 1446de6a-f5dd-437b-9554-5cb663aca4cf
+  alias: bedroom light switch 3 long_release
+  description: bedroom light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 4ff28d0dadf426e5d56b2414dfa43ae9
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 972e81c8-6cce-4948-863c-961dc4827a3b
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 4ff28d0dadf426e5d56b2414dfa43ae9
+- id: db244e36-7d1a-4048-9aa8-cdd2c913aa26
+  alias: kitchen light switch 1 short_release
+  description: kitchen light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 7427bcbb8fc7341d5f1e8c5c35e90eef
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 7ac5a7c3-3711-45bf-a26f-1b43298bdb45
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 7427bcbb8fc7341d5f1e8c5c35e90eef
+- id: 0415e8ef-a78c-472e-96a0-54736214e90e
+  alias: kitchen light switch 1 long_release
+  description: kitchen light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 7427bcbb8fc7341d5f1e8c5c35e90eef
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 436d10e3-fd33-4367-953f-47508cadf206
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 7427bcbb8fc7341d5f1e8c5c35e90eef
+- id: 0b8f6944-aceb-4dbe-918f-6fc6d745bcf1
+  alias: kitchen light switch 4 short_release
+  description: kitchen light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 7427bcbb8fc7341d5f1e8c5c35e90eef
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 35c259ab-8ca1-4a77-a2b1-1f5a58305ca9
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 7427bcbb8fc7341d5f1e8c5c35e90eef
+- id: 2d0e70cb-af60-4453-9772-0a492824bb42
+  alias: kitchen light switch 4 long_release
+  description: kitchen light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 7427bcbb8fc7341d5f1e8c5c35e90eef
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 561ffd82-717e-43bf-ad52-bfb185ac0362
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 7427bcbb8fc7341d5f1e8c5c35e90eef
+- id: c242d96b-b132-4d2d-b47a-f69b0640192e
+  alias: kitchen light switch 2 short_release
+  description: kitchen light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 7427bcbb8fc7341d5f1e8c5c35e90eef
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: d360559b-9b5b-49b4-a518-88f017b89c01
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 7427bcbb8fc7341d5f1e8c5c35e90eef
+- id: 1b8ef520-3102-4255-a084-a29b6562de0d
+  alias: kitchen light switch 2 long_release
+  description: kitchen light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 7427bcbb8fc7341d5f1e8c5c35e90eef
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 314b8963-e098-4e45-b940-60feca4b18b2
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 7427bcbb8fc7341d5f1e8c5c35e90eef
+- id: 86ecc29c-879b-439c-9d46-dbf7be28c8c2
+  alias: kitchen light switch 3 short_release
+  description: kitchen light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 7427bcbb8fc7341d5f1e8c5c35e90eef
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: b5142e34-586d-4234-bf05-1041b3e15068
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 7427bcbb8fc7341d5f1e8c5c35e90eef
+- id: 6eaeb58a-82aa-4f32-8409-a24590aa8307
+  alias: kitchen light switch 3 long_release
+  description: kitchen light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 7427bcbb8fc7341d5f1e8c5c35e90eef
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 6c9a734f-d3bf-46c6-9d04-338827b585b3
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 7427bcbb8fc7341d5f1e8c5c35e90eef
+- id: d2aede6f-918c-4ae7-a899-ee96b03274ce
+  alias: living light switch 1 short_release
+  description: living light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: c55ad65a57899e9dc42bba4f989a4992
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: a291ba1d-9d99-4b14-9d9a-26c1fa8457f1
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c55ad65a57899e9dc42bba4f989a4992
+- id: 28ff987c-4c79-48c5-b71a-3411a338dc6d
+  alias: living light switch 1 long_release
+  description: living light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: c55ad65a57899e9dc42bba4f989a4992
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: d36b79a0-c76d-48e3-acca-c68a84d6549f
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c55ad65a57899e9dc42bba4f989a4992
+- id: 61298e61-c355-41fa-8b63-c08e12098af2
+  alias: living light switch 4 short_release
+  description: living light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: c55ad65a57899e9dc42bba4f989a4992
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 13946a21-6b14-4f1b-bf54-8b7e794690f1
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c55ad65a57899e9dc42bba4f989a4992
+- id: 720af7ad-daa9-4ce0-84f4-5aa280947a44
+  alias: living light switch 4 long_release
+  description: living light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: c55ad65a57899e9dc42bba4f989a4992
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: fc678c87-c130-46ba-9ee9-17665d58b69e
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c55ad65a57899e9dc42bba4f989a4992
+- id: 80ac5ce9-c5fa-4794-a59d-9fdccc85244c
+  alias: living light switch 2 short_release
+  description: living light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: c55ad65a57899e9dc42bba4f989a4992
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 010ba86b-62fa-42e7-93f4-c6028fbca5e1
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c55ad65a57899e9dc42bba4f989a4992
+- id: 8c20a72e-d1c8-4d6f-9919-ff4ccc90d427
+  alias: living light switch 2 long_release
+  description: living light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: c55ad65a57899e9dc42bba4f989a4992
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 6b7cc866-fa25-447b-914f-0031bda2edd8
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c55ad65a57899e9dc42bba4f989a4992
+- id: bb007dd6-1f74-4b10-9f3f-c5a2c420b330
+  alias: living light switch 3 short_release
+  description: living light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: c55ad65a57899e9dc42bba4f989a4992
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 2844b7cb-5be8-4b68-a1dc-67f6cdd544ed
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c55ad65a57899e9dc42bba4f989a4992
+- id: 7a23a3e0-b5c0-4a90-85ea-d69feac7d335
+  alias: living light switch 3 long_release
+  description: living light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: c55ad65a57899e9dc42bba4f989a4992
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: b08ed6da-c726-4180-a298-178ece788482
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c55ad65a57899e9dc42bba4f989a4992
+- id: 93cdb661-e0d9-4fde-8e8f-44fab2f2897e
+  alias: gym light switch 1 short_release
+  description: gym light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 8b01ca8e7bea42df0365d548e7a42710
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: ae5edddd-6912-4577-a3d2-ebae40140703
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 8b01ca8e7bea42df0365d548e7a42710
+- id: 097cfc56-25bd-4626-9329-a2808c2a7abf
+  alias: gym light switch 1 long_release
+  description: gym light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 8b01ca8e7bea42df0365d548e7a42710
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 97786c05-11a0-41c8-b582-40e495095eb5
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 8b01ca8e7bea42df0365d548e7a42710
+- id: 0af563ee-652c-4820-a92b-6ec8963469de
+  alias: gym light switch 4 short_release
+  description: gym light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 8b01ca8e7bea42df0365d548e7a42710
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 8c7ae3de-3d61-47e2-b546-b022a5c57409
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 8b01ca8e7bea42df0365d548e7a42710
+- id: 69385610-dc3a-4e4f-8fc8-07f7c65a419a
+  alias: gym light switch 4 long_release
+  description: gym light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 8b01ca8e7bea42df0365d548e7a42710
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 62e3ee2d-392f-4a9c-8931-3dd2cbd81990
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 8b01ca8e7bea42df0365d548e7a42710
+- id: 6819f384-2b15-46b0-b862-677e41f51967
+  alias: gym light switch 2 short_release
+  description: gym light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 8b01ca8e7bea42df0365d548e7a42710
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: d0c4c3ab-921c-49bc-9be3-268699323374
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 8b01ca8e7bea42df0365d548e7a42710
+- id: fcdfbc88-11a9-473d-80d0-4766b36d7856
+  alias: gym light switch 2 long_release
+  description: gym light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 8b01ca8e7bea42df0365d548e7a42710
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 320da4c5-11ff-4d9a-b7fb-542844eda045
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 8b01ca8e7bea42df0365d548e7a42710
+- id: 1168e3dc-1e2c-4044-99ac-226874e4dd78
+  alias: gym light switch 3 short_release
+  description: gym light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 8b01ca8e7bea42df0365d548e7a42710
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 3916fd21-703b-4931-920c-710a7e2abacf
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 8b01ca8e7bea42df0365d548e7a42710
+- id: babe8606-b6e6-4367-9c64-d13c4cc394ef
+  alias: gym light switch 3 long_release
+  description: gym light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 8b01ca8e7bea42df0365d548e7a42710
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: ddf30fd9-9c98-4c8e-b349-d5e12264dba2
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 8b01ca8e7bea42df0365d548e7a42710
+- id: bee88632-4598-4774-81e8-509f4d14fae3
+  alias: office bathroom sconces light switch 1 short_release
+  description: office bathroom sconces light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 41d15f1c1e9ffe2ece36626c15e51e48
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 7ab8770c-eb0c-4c1c-9142-1a885a204a0c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 41d15f1c1e9ffe2ece36626c15e51e48
+- id: 5bf5c397-1a74-4740-8340-c3ca004aeb8c
+  alias: office bathroom sconces light switch 1 long_release
+  description: office bathroom sconces light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 41d15f1c1e9ffe2ece36626c15e51e48
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 9dfebed5-0745-4e2f-adb6-52f27ab958ca
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 41d15f1c1e9ffe2ece36626c15e51e48
+- id: 4064bedb-c73e-4305-8ca7-d85e83afa3f8
+  alias: office bathroom sconces light switch 4 short_release
+  description: office bathroom sconces light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 41d15f1c1e9ffe2ece36626c15e51e48
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 5b9ec0bc-8413-49d5-9bd1-1ecac5516b8e
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 41d15f1c1e9ffe2ece36626c15e51e48
+- id: 95cea20d-f897-4aeb-ad19-6797bae9a35f
+  alias: office bathroom sconces light switch 4 long_release
+  description: office bathroom sconces light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 41d15f1c1e9ffe2ece36626c15e51e48
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 13f653b0-ef85-4afa-9671-180d168a478b
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 41d15f1c1e9ffe2ece36626c15e51e48
+- id: d29ddeb2-d11f-42a1-b607-8adb8e2e88fd
+  alias: office bathroom sconces light switch 2 short_release
+  description: office bathroom sconces light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 41d15f1c1e9ffe2ece36626c15e51e48
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 82d4eafa-7b57-40f4-a72e-6cb3ad14b704
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 41d15f1c1e9ffe2ece36626c15e51e48
+- id: 251ae8b6-1334-4cbc-9cd6-351979420867
+  alias: office bathroom sconces light switch 2 long_release
+  description: office bathroom sconces light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 41d15f1c1e9ffe2ece36626c15e51e48
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: ead75d2d-5bea-4a83-9064-dc51456ad71d
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 41d15f1c1e9ffe2ece36626c15e51e48
+- id: 273c88a3-be71-4b3c-91e6-e4d52751eebe
+  alias: office bathroom sconces light switch 3 short_release
+  description: office bathroom sconces light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 41d15f1c1e9ffe2ece36626c15e51e48
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 854d207a-baaa-4655-ba27-a1da7e1146bb
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 41d15f1c1e9ffe2ece36626c15e51e48
+- id: 3889e7b2-38d6-4245-b6a6-24a20f1ed5b5
+  alias: office bathroom sconces light switch 3 long_release
+  description: office bathroom sconces light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 41d15f1c1e9ffe2ece36626c15e51e48
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: ee55d6b7-7e1c-4558-b7da-9b55b064da67
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 41d15f1c1e9ffe2ece36626c15e51e48
+- id: 261041ab-d4da-417f-b176-680157fad3fa
+  alias: office closet light switch 1 short_release
+  description: office closet light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 5e6e957cd00b588da3a674a777fcf510
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 142c95a1-895a-4353-85d9-2d52f9c14d0c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 5e6e957cd00b588da3a674a777fcf510
+- id: 838057e8-b893-4dd4-b6b6-dda0932f16c9
+  alias: office closet light switch 1 long_release
+  description: office closet light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 5e6e957cd00b588da3a674a777fcf510
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 425b4c84-bd68-4536-b51d-74a6005dc557
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 5e6e957cd00b588da3a674a777fcf510
+- id: 6dd37a88-85b7-421d-95a2-f4d352259596
+  alias: office closet light switch 4 short_release
+  description: office closet light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 5e6e957cd00b588da3a674a777fcf510
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: aef8df9a-846c-4ab9-951e-de87f6ae6449
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 5e6e957cd00b588da3a674a777fcf510
+- id: e4d0d069-b7a9-4ea9-a05e-704c434350b8
+  alias: office closet light switch 4 long_release
+  description: office closet light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 5e6e957cd00b588da3a674a777fcf510
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 1289c9a3-a226-41fa-81ac-9935fab98c6c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 5e6e957cd00b588da3a674a777fcf510
+- id: 497efeca-1bc0-4a04-964c-1fba82421233
+  alias: office closet light switch 2 short_release
+  description: office closet light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 5e6e957cd00b588da3a674a777fcf510
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: fb240feb-0ec6-477e-8e4c-6749d06645a3
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 5e6e957cd00b588da3a674a777fcf510
+- id: 423a8dc5-4eb4-40e3-80f1-ef841a097cbd
+  alias: office closet light switch 2 long_release
+  description: office closet light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 5e6e957cd00b588da3a674a777fcf510
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: a7c2594f-6784-4e11-96d7-f7c02567a703
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 5e6e957cd00b588da3a674a777fcf510
+- id: 2039e1a6-64d8-4288-bd4d-235e571e9971
+  alias: office closet light switch 3 short_release
+  description: office closet light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 5e6e957cd00b588da3a674a777fcf510
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 1c01e31c-e827-4250-b0ba-a7f6ce0f3768
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 5e6e957cd00b588da3a674a777fcf510
+- id: b1620be7-ceb0-4578-b700-a977a1559cbe
+  alias: office closet light switch 3 long_release
+  description: office closet light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 5e6e957cd00b588da3a674a777fcf510
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: b1e6420d-7af0-4773-b067-3a504545535c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 5e6e957cd00b588da3a674a777fcf510
+- id: 87e55823-aa75-40cb-aca1-6413df734670
+  alias: bedroom light switch 1 short_release
+  description: bedroom light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: c4b6de4ddac52dbf5039cb7343d18edd
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: a99ed7e5-86d5-4054-8802-71779394639d
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c4b6de4ddac52dbf5039cb7343d18edd
+- id: 60952080-11c8-465e-be7e-c83c3c7d9919
+  alias: bedroom light switch 1 long_release
+  description: bedroom light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: c4b6de4ddac52dbf5039cb7343d18edd
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 0999ebe6-4f75-425a-b1dd-8453ec4fbee4
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c4b6de4ddac52dbf5039cb7343d18edd
+- id: a0639a70-c1d3-498a-9ba4-ac5e17229ae2
+  alias: bedroom light switch 4 short_release
+  description: bedroom light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: c4b6de4ddac52dbf5039cb7343d18edd
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 5961ed2b-1e80-4cae-86e5-ae748e32af3a
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c4b6de4ddac52dbf5039cb7343d18edd
+- id: ab75dd9f-9cb3-48c0-84b7-a6fb87622a83
+  alias: bedroom light switch 4 long_release
+  description: bedroom light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: c4b6de4ddac52dbf5039cb7343d18edd
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 55ad8ef9-10e0-46d8-ae77-b89a73825d90
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c4b6de4ddac52dbf5039cb7343d18edd
+- id: 9219486e-7c24-4352-9d2b-92435ed2e206
+  alias: bedroom light switch 2 short_release
+  description: bedroom light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: c4b6de4ddac52dbf5039cb7343d18edd
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 47f9b364-7f6b-44d5-9af5-34b62bdf6a2c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c4b6de4ddac52dbf5039cb7343d18edd
+- id: bdc5c88e-c83e-4a83-a4b1-ee353910d02d
+  alias: bedroom light switch 2 long_release
+  description: bedroom light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: c4b6de4ddac52dbf5039cb7343d18edd
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 13ba3796-e0c2-439d-aa40-4ba91289aaac
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c4b6de4ddac52dbf5039cb7343d18edd
+- id: 02996a0a-7b77-4eba-b95f-6719e3e123e1
+  alias: bedroom light switch 3 short_release
+  description: bedroom light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: c4b6de4ddac52dbf5039cb7343d18edd
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 1c42566d-24f1-4e31-a993-84545a1a92c3
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c4b6de4ddac52dbf5039cb7343d18edd
+- id: 9b0922c4-0bfe-4a49-8689-9b4ca45a4a60
+  alias: bedroom light switch 3 long_release
+  description: bedroom light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: c4b6de4ddac52dbf5039cb7343d18edd
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 8628f81d-4741-48a3-afd6-be4a088b6653
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: c4b6de4ddac52dbf5039cb7343d18edd
+- id: 6f26733d-c6e7-4a0b-94d2-1009641b0065
+  alias: living light switch 1 short_release
+  description: living light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 171e314aedfcffedbc782cdeb9147fa6
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 1978be6e-15e5-4567-aacf-9e176450e5c5
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 171e314aedfcffedbc782cdeb9147fa6
+- id: 0bd27b40-d827-49d1-9d85-059ba72e9485
+  alias: living light switch 1 long_release
+  description: living light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 171e314aedfcffedbc782cdeb9147fa6
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 432b05c3-61e7-4b1b-b453-24ffc6265d8a
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 171e314aedfcffedbc782cdeb9147fa6
+- id: d090070c-903a-4c1c-98f9-f3e20b4ef51d
+  alias: living light switch 4 short_release
+  description: living light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 171e314aedfcffedbc782cdeb9147fa6
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 222430b8-ecf1-40fc-a0bb-c74a1326686f
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 171e314aedfcffedbc782cdeb9147fa6
+- id: b724982c-3250-4fe9-9b58-53040ac3853b
+  alias: living light switch 4 long_release
+  description: living light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 171e314aedfcffedbc782cdeb9147fa6
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 628b98b4-8990-4438-8339-566f547d6ced
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 171e314aedfcffedbc782cdeb9147fa6
+- id: 28358bd6-e2e7-4b4c-8dae-eba537c07bbc
+  alias: living light switch 2 short_release
+  description: living light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 171e314aedfcffedbc782cdeb9147fa6
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 53c52657-33fc-4360-bef2-70363955b01f
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 171e314aedfcffedbc782cdeb9147fa6
+- id: 1358e10e-e951-4c9f-8522-8be6268f494c
+  alias: living light switch 2 long_release
+  description: living light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 171e314aedfcffedbc782cdeb9147fa6
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 5882a69d-0244-4e9f-a74f-3e9cbdb39c04
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 171e314aedfcffedbc782cdeb9147fa6
+- id: 65a7e6c7-503d-4fd0-b521-2a85c0139688
+  alias: living light switch 3 short_release
+  description: living light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 171e314aedfcffedbc782cdeb9147fa6
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 195b867b-4817-4845-923d-c5bc7c4126c9
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 171e314aedfcffedbc782cdeb9147fa6
+- id: 3ea0d59f-286d-45e5-9027-70f82217d3fc
+  alias: living light switch 3 long_release
+  description: living light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 171e314aedfcffedbc782cdeb9147fa6
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: e75bfd88-051d-4b95-a22c-ea12d220e5cd
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 171e314aedfcffedbc782cdeb9147fa6
+- id: ccabd569-351e-4e16-bbbf-224e76104755
+  alias: office, theatre light switch 1 short_release
+  description: office, theatre light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 3a1d4ef0188be4f5d9f0f6fca9d82866
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 3093b6a3-6ac1-4a0d-9dd2-d36aea0ecb62
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 3a1d4ef0188be4f5d9f0f6fca9d82866
+- id: 9d7db3a9-6b49-4e9f-97b2-60547a67f5f6
+  alias: office, theatre light switch 1 long_release
+  description: office, theatre light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 3a1d4ef0188be4f5d9f0f6fca9d82866
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: c79b969c-70fd-4ce5-a6db-40fd3ac13610
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 3a1d4ef0188be4f5d9f0f6fca9d82866
+- id: abbd27c9-8f84-4dc2-ab6f-37e319310e0d
+  alias: office, theatre light switch 4 short_release
+  description: office, theatre light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 3a1d4ef0188be4f5d9f0f6fca9d82866
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 6c7e8f21-9aca-473a-ba5b-926603bfdb35
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 3a1d4ef0188be4f5d9f0f6fca9d82866
+- id: 75bb0433-4511-46f2-82ff-40c692bc917d
+  alias: office, theatre light switch 4 long_release
+  description: office, theatre light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 3a1d4ef0188be4f5d9f0f6fca9d82866
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: efa517b2-3e4f-4850-8be7-0cf3290a4f20
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 3a1d4ef0188be4f5d9f0f6fca9d82866
+- id: f8a07f8b-dff1-4cef-bae8-399d9c7b1aa7
+  alias: office, theatre light switch 2 short_release
+  description: office, theatre light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 3a1d4ef0188be4f5d9f0f6fca9d82866
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 456378ea-28bd-4344-8a43-4bc01c8715e0
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 3a1d4ef0188be4f5d9f0f6fca9d82866
+- id: b409962d-3e96-463d-a8e2-1cdbf55da151
+  alias: office, theatre light switch 2 long_release
+  description: office, theatre light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 3a1d4ef0188be4f5d9f0f6fca9d82866
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 36012e89-3f4e-470f-8704-ac3ae6e2ecb5
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 3a1d4ef0188be4f5d9f0f6fca9d82866
+- id: 219fba84-d6f1-40f6-8d5d-46e058ad7996
+  alias: office, theatre light switch 3 short_release
+  description: office, theatre light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 3a1d4ef0188be4f5d9f0f6fca9d82866
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 367abd8b-b5d0-4935-98d0-8fbe04662e89
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 3a1d4ef0188be4f5d9f0f6fca9d82866
+- id: a67fbb2c-6fb6-448e-829e-82a5ed7a3cfc
+  alias: office, theatre light switch 3 long_release
+  description: office, theatre light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 3a1d4ef0188be4f5d9f0f6fca9d82866
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 7d1c2ab0-1eab-4888-92f0-2358126514fc
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 3a1d4ef0188be4f5d9f0f6fca9d82866
+- id: b3b1544f-0071-43b9-a033-a37e5096d55f
+  alias: office, theatre light switch 1 short_release
+  description: office, theatre light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 184744e1c9629f5df45c0df8483c9d5e
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 6da7387f-849d-4017-b8c7-d1468295bbc5
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 184744e1c9629f5df45c0df8483c9d5e
+- id: b0325c60-9e38-49d0-8870-201c41e30db2
+  alias: office, theatre light switch 1 long_release
+  description: office, theatre light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 184744e1c9629f5df45c0df8483c9d5e
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 4638fcd2-5bf9-4f88-9337-aa15be67418c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 184744e1c9629f5df45c0df8483c9d5e
+- id: eb7e428b-843a-45f2-b6ee-74c0058c41c3
+  alias: office, theatre light switch 4 short_release
+  description: office, theatre light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 184744e1c9629f5df45c0df8483c9d5e
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 2982cd28-c8d1-402e-a4ac-28de8d792ff2
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 184744e1c9629f5df45c0df8483c9d5e
+- id: 49452abd-a5fa-4a99-a711-94975a716110
+  alias: office, theatre light switch 4 long_release
+  description: office, theatre light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 184744e1c9629f5df45c0df8483c9d5e
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 6e096089-6c2e-4fcc-89d2-a42f046e6b84
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 184744e1c9629f5df45c0df8483c9d5e
+- id: 130d61cc-6e38-42bc-9d1f-1422a46eb456
+  alias: office, theatre light switch 2 short_release
+  description: office, theatre light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 184744e1c9629f5df45c0df8483c9d5e
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: d6a08417-c03f-4959-8a31-9ec111735e15
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 184744e1c9629f5df45c0df8483c9d5e
+- id: dfe2cc1c-e29e-4df4-b02a-dd93510449b0
+  alias: office, theatre light switch 2 long_release
+  description: office, theatre light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 184744e1c9629f5df45c0df8483c9d5e
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 0fc74803-ac7a-4b3c-a853-5152047fbef2
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 184744e1c9629f5df45c0df8483c9d5e
+- id: 26943a09-b0ae-4c0e-bf91-6a92f5234299
+  alias: office, theatre light switch 3 short_release
+  description: office, theatre light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 184744e1c9629f5df45c0df8483c9d5e
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 5d578c03-ddbc-4eba-abac-c2da780c8475
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 184744e1c9629f5df45c0df8483c9d5e
+- id: b87b0c08-5bc6-41e4-b515-0a4a9acf1aef
+  alias: office, theatre light switch 3 long_release
+  description: office, theatre light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 184744e1c9629f5df45c0df8483c9d5e
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 3655996c-1104-4add-8693-deed4a44f0cc
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 184744e1c9629f5df45c0df8483c9d5e
+- id: aab86fb2-f7b3-4ab8-a1f8-a24f5c8c6826
+  alias: living, hallway light switch 1 short_release
+  description: living, hallway light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 0500d843451d55b553f8fadfcfde14f3
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: fb0791cd-4896-4a03-a0dd-321ceaea6b93
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 0500d843451d55b553f8fadfcfde14f3
+- id: 6aecb8ad-d629-4669-8a7e-167c2e8ac124
+  alias: living, hallway light switch 1 long_release
+  description: living, hallway light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 0500d843451d55b553f8fadfcfde14f3
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 7d0acab8-0ad5-4733-9c3b-746e246712d0
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 0500d843451d55b553f8fadfcfde14f3
+- id: 8cbcdcc1-cd3c-49b0-8ee5-64ba83892398
+  alias: living, hallway light switch 4 short_release
+  description: living, hallway light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 0500d843451d55b553f8fadfcfde14f3
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 555fcf43-da84-4390-8ff4-e67242086183
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 0500d843451d55b553f8fadfcfde14f3
+- id: 59ee7a11-b406-4373-bf42-aa996a66838b
+  alias: living, hallway light switch 4 long_release
+  description: living, hallway light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 0500d843451d55b553f8fadfcfde14f3
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 08175be3-90d5-41d4-8259-b04123deb020
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 0500d843451d55b553f8fadfcfde14f3
+- id: b4d32e01-3ca0-4bc8-a3f4-ccffa2524337
+  alias: living, hallway light switch 2 short_release
+  description: living, hallway light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 0500d843451d55b553f8fadfcfde14f3
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: fc9b34c3-c613-44ea-99b4-fa5aa6870b64
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 0500d843451d55b553f8fadfcfde14f3
+- id: 8a2853f5-4afa-40e1-a434-1bea98ccc979
+  alias: living, hallway light switch 2 long_release
+  description: living, hallway light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 0500d843451d55b553f8fadfcfde14f3
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 1a7e32c8-1f7e-4eda-9c8f-f13d25ab6b1e
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 0500d843451d55b553f8fadfcfde14f3
+- id: 3beac535-b882-4e0e-9c02-b23e9b8eea93
+  alias: living, hallway light switch 3 short_release
+  description: living, hallway light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 0500d843451d55b553f8fadfcfde14f3
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: fa9146cf-11f5-4a4d-8c0d-dd3e4552ad25
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 0500d843451d55b553f8fadfcfde14f3
+- id: c75ac37f-a05b-4ee4-9c7a-0f1a7e10fbb3
+  alias: living, hallway light switch 3 long_release
+  description: living, hallway light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 0500d843451d55b553f8fadfcfde14f3
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 0ad11710-b5b7-4788-8ca2-0e559eeb24c4
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 0500d843451d55b553f8fadfcfde14f3
+- id: 3b9e3e9d-ed4f-4863-98b8-e433fc21670f
+  alias: bedroom bathroom light switch 1 short_release
+  description: bedroom bathroom light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 9579fcc315e480bc873c3f1012340402
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 3fe7d40a-76e8-401a-8062-bc29d53105e0
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 9579fcc315e480bc873c3f1012340402
+- id: 9b26dd4f-a059-4bb9-8bcc-f379f2e6370e
+  alias: bedroom bathroom light switch 1 long_release
+  description: bedroom bathroom light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 9579fcc315e480bc873c3f1012340402
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 2cf5d17b-85b0-4360-92d7-9b7184e37296
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 9579fcc315e480bc873c3f1012340402
+- id: 298492c2-6a8b-4038-9240-a1c061c3b79a
+  alias: bedroom bathroom light switch 4 short_release
+  description: bedroom bathroom light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 9579fcc315e480bc873c3f1012340402
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 83e68f02-23de-4ff9-a62a-eef10b07c035
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 9579fcc315e480bc873c3f1012340402
+- id: d8b39148-c364-4a28-ae4d-2fe3cd0de3da
+  alias: bedroom bathroom light switch 4 long_release
+  description: bedroom bathroom light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 9579fcc315e480bc873c3f1012340402
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 5b38bf60-e410-4375-bf05-276d89c4c2a6
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 9579fcc315e480bc873c3f1012340402
+- id: 6982eebc-904d-422f-af56-17102747efd4
+  alias: bedroom bathroom light switch 2 short_release
+  description: bedroom bathroom light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 9579fcc315e480bc873c3f1012340402
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: e80ebeb6-be41-4271-bf6f-5e776bf39aa5
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 9579fcc315e480bc873c3f1012340402
+- id: 6e307fc1-1f55-4546-887f-4627853dd0f5
+  alias: bedroom bathroom light switch 2 long_release
+  description: bedroom bathroom light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 9579fcc315e480bc873c3f1012340402
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 0e32100f-2e6a-4620-a30e-796d2415dbc4
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 9579fcc315e480bc873c3f1012340402
+- id: 8ca30bdb-01f2-4d9f-b745-bfb80e7f908e
+  alias: bedroom bathroom light switch 3 short_release
+  description: bedroom bathroom light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 9579fcc315e480bc873c3f1012340402
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: d00aa6fd-20f8-424e-bcf1-45a3874c0543
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 9579fcc315e480bc873c3f1012340402
+- id: 4cb20922-c3d3-4ab0-9772-e07c7c95239e
+  alias: bedroom bathroom light switch 3 long_release
+  description: bedroom bathroom light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 9579fcc315e480bc873c3f1012340402
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 6f07639d-ba70-4e54-b8da-0f9af65e02c4
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 9579fcc315e480bc873c3f1012340402
+- id: 38f6059f-ac6a-4ecb-aee1-c4d07b5045d2
+  alias: bedroom closet light switch 1 short_release
+  description: bedroom closet light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: 44aa68f4e043c4f9061ee458d89716ea
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: a14720e8-093b-4982-9674-605a77108bd0
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 44aa68f4e043c4f9061ee458d89716ea
+- id: 8cb4c9d4-609d-483b-95e1-d8788f20b9e8
+  alias: bedroom closet light switch 1 long_release
+  description: bedroom closet light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: 44aa68f4e043c4f9061ee458d89716ea
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 9e71b7b7-27d6-4e70-92b0-962d8bc65601
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 44aa68f4e043c4f9061ee458d89716ea
+- id: dc8cf3c0-0fae-41ed-8a21-de2fb4af63aa
+  alias: bedroom closet light switch 4 short_release
+  description: bedroom closet light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: 44aa68f4e043c4f9061ee458d89716ea
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 4b2510df-3d8f-4dee-b929-275cba281926
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 44aa68f4e043c4f9061ee458d89716ea
+- id: 36051399-5de7-4891-a98f-43a1b9dd0b65
+  alias: bedroom closet light switch 4 long_release
+  description: bedroom closet light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: 44aa68f4e043c4f9061ee458d89716ea
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 6457d90c-6036-43d0-8ac0-c16c1a24a3b2
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 44aa68f4e043c4f9061ee458d89716ea
+- id: f463ac2a-f1d2-4851-9060-d81df24cd3c6
+  alias: bedroom closet light switch 2 short_release
+  description: bedroom closet light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: 44aa68f4e043c4f9061ee458d89716ea
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: b150bec3-f017-4f0f-a15f-69bd0da0e035
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 44aa68f4e043c4f9061ee458d89716ea
+- id: 84d38e0a-4344-47e2-b771-62d4d7db838b
+  alias: bedroom closet light switch 2 long_release
+  description: bedroom closet light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: 44aa68f4e043c4f9061ee458d89716ea
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: e10ff747-e5f6-466b-9716-0a844d1f265a
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 44aa68f4e043c4f9061ee458d89716ea
+- id: 308da303-a36a-4692-ae28-4fd1d1edc5ad
+  alias: bedroom closet light switch 3 short_release
+  description: bedroom closet light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: 44aa68f4e043c4f9061ee458d89716ea
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 9e9507e5-b3be-47a3-82fc-00a40b067edf
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 44aa68f4e043c4f9061ee458d89716ea
+- id: 866f8565-28c5-421b-8cab-66fe66836c1e
+  alias: bedroom closet light switch 3 long_release
+  description: bedroom closet light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: 44aa68f4e043c4f9061ee458d89716ea
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: b5a1ff7a-0240-421a-b954-f5934c94fba1
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: 44aa68f4e043c4f9061ee458d89716ea
+- id: 29427816-8916-4b88-bc57-fb93d48cd54d
+  alias: hallway light switch 1 short_release
+  description: hallway light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: cc56362676d97c41264cc5fe8d690114
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: f31d3579-7ce8-4b5f-9603-8f7709d94667
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cc56362676d97c41264cc5fe8d690114
+- id: efe8b1f0-3017-4dc4-992c-a43cd4d975f1
+  alias: hallway light switch 1 long_release
+  description: hallway light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: cc56362676d97c41264cc5fe8d690114
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 6ade9b90-f53f-4397-b564-c0bd0720ac39
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cc56362676d97c41264cc5fe8d690114
+- id: 717052b7-0f85-412e-8175-97559dc26b4e
+  alias: hallway light switch 4 short_release
+  description: hallway light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: cc56362676d97c41264cc5fe8d690114
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: a8a4ddf5-6643-46ad-b6aa-4ac41c3a4f33
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cc56362676d97c41264cc5fe8d690114
+- id: 2dc15d51-e46b-4355-a701-c098eae91f99
+  alias: hallway light switch 4 long_release
+  description: hallway light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: cc56362676d97c41264cc5fe8d690114
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: ca10e08a-dc34-4b7a-af2c-6b4ea7c7814e
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cc56362676d97c41264cc5fe8d690114
+- id: e0adf14c-5016-4cc7-8e68-91ac856fc0fe
+  alias: hallway light switch 2 short_release
+  description: hallway light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: cc56362676d97c41264cc5fe8d690114
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 1147e983-3ef8-400a-89ac-3a13e97aa273
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cc56362676d97c41264cc5fe8d690114
+- id: 14baec81-1e87-4227-af9d-deb1f3aa0a02
+  alias: hallway light switch 2 long_release
+  description: hallway light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: cc56362676d97c41264cc5fe8d690114
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 4ea868d3-8bd9-4ddc-aba9-51ffeb5c8088
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cc56362676d97c41264cc5fe8d690114
+- id: 500eed77-bf88-49fa-8b2c-ade3b5bed47a
+  alias: hallway light switch 3 short_release
+  description: hallway light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: cc56362676d97c41264cc5fe8d690114
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 85713fb1-d8d5-478e-b4a2-02d76e6a380f
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cc56362676d97c41264cc5fe8d690114
+- id: 5c1f4766-5d83-4d08-a5f4-fd58de8d1b55
+  alias: hallway light switch 3 long_release
+  description: hallway light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: cc56362676d97c41264cc5fe8d690114
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 44c926b0-bfcd-49a9-a186-5a8494996729
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: cc56362676d97c41264cc5fe8d690114
+- id: 985d9db4-3734-4ee0-a76a-eed0ab5dde32
+  alias: laundry light switch 1 short_release
+  description: laundry light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: dee3a5247de17d1ca6665efa26107b30
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 79a477f1-f90e-4b78-974a-8939d542d0a9
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: dee3a5247de17d1ca6665efa26107b30
+- id: e0ddbae3-796c-421a-b750-efa2162e0322
+  alias: laundry light switch 1 long_release
+  description: laundry light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: dee3a5247de17d1ca6665efa26107b30
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: d9b6193f-8de2-450b-89a1-1eb793003174
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: dee3a5247de17d1ca6665efa26107b30
+- id: 5463b58e-8794-470d-b8a2-ed10260108ac
+  alias: laundry light switch 4 short_release
+  description: laundry light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: dee3a5247de17d1ca6665efa26107b30
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 4b718a4f-4fb2-47e8-8992-927f7942a85b
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: dee3a5247de17d1ca6665efa26107b30
+- id: 63619c9b-b0cc-4a1d-9100-bc96ca1f59f5
+  alias: laundry light switch 4 long_release
+  description: laundry light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: dee3a5247de17d1ca6665efa26107b30
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 907f7e54-dfa9-4876-bc7e-c97f192f5be1
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: dee3a5247de17d1ca6665efa26107b30
+- id: b274dbef-6d78-4483-b6e3-3caf701c8cab
+  alias: laundry light switch 2 short_release
+  description: laundry light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: dee3a5247de17d1ca6665efa26107b30
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: dd1aa7e4-4b2e-40e3-be1a-1befd5d11d6d
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: dee3a5247de17d1ca6665efa26107b30
+- id: ab94d36e-1e62-450b-8fae-6bfc1e3b80e3
+  alias: laundry light switch 2 long_release
+  description: laundry light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: dee3a5247de17d1ca6665efa26107b30
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: 2605d13d-4a6b-431c-a2d4-82ab136d0235
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: dee3a5247de17d1ca6665efa26107b30
+- id: 59b2b6e5-e1fb-468a-9e64-bb83536662a1
+  alias: laundry light switch 3 short_release
+  description: laundry light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: dee3a5247de17d1ca6665efa26107b30
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: 005a63d6-5347-4183-8897-2ae81cb1d1cf
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: dee3a5247de17d1ca6665efa26107b30
+- id: efe724fb-6fd2-41e3-8997-2d44ed0cf4fd
+  alias: laundry light switch 3 long_release
+  description: laundry light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: dee3a5247de17d1ca6665efa26107b30
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 967bfe27-6fa8-4d62-97c1-c02273ad9391
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: dee3a5247de17d1ca6665efa26107b30
+- id: 3a7ce00b-2f0b-497d-a3ae-7611b65a232b
+  alias: hallway bathroom light switch 1 short_release
+  description: hallway bathroom light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: e8e41a9e09dea734095cfd14f4246a23
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: 9aae42a4-ff85-452f-8baf-b373193d7e41
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e8e41a9e09dea734095cfd14f4246a23
+- id: f7360c9e-2fa9-4e66-8142-55fdc5a3c3c9
+  alias: hallway bathroom light switch 1 long_release
+  description: hallway bathroom light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: e8e41a9e09dea734095cfd14f4246a23
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 6a9efbfc-ee35-45ef-bba7-bde5d56d8ae2
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e8e41a9e09dea734095cfd14f4246a23
+- id: 2043f541-5831-4675-99d7-0cf6c2dc44c1
+  alias: hallway bathroom light switch 4 short_release
+  description: hallway bathroom light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: e8e41a9e09dea734095cfd14f4246a23
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: d93f15b5-7709-4cc9-acb1-2ecb35d65778
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e8e41a9e09dea734095cfd14f4246a23
+- id: bb9dc660-4d7d-4709-8765-09af5d7f325d
+  alias: hallway bathroom light switch 4 long_release
+  description: hallway bathroom light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: e8e41a9e09dea734095cfd14f4246a23
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: 3069b5ef-bc13-42be-8690-3281d09c31be
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e8e41a9e09dea734095cfd14f4246a23
+- id: 40875ca1-006a-4e45-93fc-87a40b2b65f3
+  alias: hallway bathroom light switch 2 short_release
+  description: hallway bathroom light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: e8e41a9e09dea734095cfd14f4246a23
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 4f767aec-45ba-4a1d-a1a4-5d4e9adfea0a
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e8e41a9e09dea734095cfd14f4246a23
+- id: c46dedc5-b187-4ec7-a8ec-adc5ead9755c
+  alias: hallway bathroom light switch 2 long_release
+  description: hallway bathroom light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: e8e41a9e09dea734095cfd14f4246a23
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: c841cc9a-e7bb-4c6a-8947-0d05226a24e2
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e8e41a9e09dea734095cfd14f4246a23
+- id: c9556c57-ad5d-40cf-aa4d-f75609e7c78c
+  alias: hallway bathroom light switch 3 short_release
+  description: hallway bathroom light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: e8e41a9e09dea734095cfd14f4246a23
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: f3212713-61f2-41fb-8373-7b89df840281
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e8e41a9e09dea734095cfd14f4246a23
+- id: 317681b9-c7e3-4c5c-b0fe-012ce2a8ee93
+  alias: hallway bathroom light switch 3 long_release
+  description: hallway bathroom light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: e8e41a9e09dea734095cfd14f4246a23
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 5ff21288-aac9-4729-9ea6-f316b0bf40d6
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: e8e41a9e09dea734095cfd14f4246a23
+- id: e04e3d4b-9ed7-4ce9-b154-89ce12149fbd
+  alias: kitchen light switch 1 short_release
+  description: kitchen light switch 1 short_release
+  mode: single
+  trigger:
+  - device_id: d3f35205e883d47866a5707f06b9d143
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 1
+    unique_id: a78cc119-20b9-454b-9128-cf78deffc7f1
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: d3f35205e883d47866a5707f06b9d143
+- id: a07cbc2e-e9f9-483f-8ca7-defdba14e2fc
+  alias: kitchen light switch 1 long_release
+  description: kitchen light switch 1 long_release
+  mode: single
+  trigger:
+  - device_id: d3f35205e883d47866a5707f06b9d143
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 1
+    unique_id: 1016845b-a583-49ea-8aca-95095013c845
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: d3f35205e883d47866a5707f06b9d143
+- id: 2e5e31a4-c5f3-4737-a166-a2271e55d7a7
+  alias: kitchen light switch 4 short_release
+  description: kitchen light switch 4 short_release
+  mode: single
+  trigger:
+  - device_id: d3f35205e883d47866a5707f06b9d143
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 4
+    unique_id: 6f7c3c90-4c08-4586-8098-d2174dba999a
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: d3f35205e883d47866a5707f06b9d143
+- id: 1b958398-3616-4336-a797-fb4bd92e8086
+  alias: kitchen light switch 4 long_release
+  description: kitchen light switch 4 long_release
+  mode: single
+  trigger:
+  - device_id: d3f35205e883d47866a5707f06b9d143
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 4
+    unique_id: b5d001cb-31b7-408e-a2f1-a95305d400e3
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: d3f35205e883d47866a5707f06b9d143
+- id: b0e0cef0-c286-487b-a668-8b789e38cb3c
+  alias: kitchen light switch 2 short_release
+  description: kitchen light switch 2 short_release
+  mode: single
+  trigger:
+  - device_id: d3f35205e883d47866a5707f06b9d143
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 2
+    unique_id: 55d8c913-20f2-49ad-949e-3e8e4af8be7f
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: d3f35205e883d47866a5707f06b9d143
+- id: 206f9600-553f-4320-9840-eb10b25c0d06
+  alias: kitchen light switch 2 long_release
+  description: kitchen light switch 2 long_release
+  mode: single
+  trigger:
+  - device_id: d3f35205e883d47866a5707f06b9d143
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 2
+    unique_id: e61dc245-09a8-407b-8ed0-a0e7095045a3
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: d3f35205e883d47866a5707f06b9d143
+- id: 13577ea2-aabb-4b03-9764-18eaa7710061
+  alias: kitchen light switch 3 short_release
+  description: kitchen light switch 3 short_release
+  mode: single
+  trigger:
+  - device_id: d3f35205e883d47866a5707f06b9d143
+    domain: hue
+    platform: device
+    type: short_release
+    subtype: 3
+    unique_id: bd1f4f7e-b02c-415d-b64d-53da9aff711c
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: d3f35205e883d47866a5707f06b9d143
+- id: 748f8de0-59f8-4a2d-b595-764a61f4a0ec
+  alias: kitchen light switch 3 long_release
+  description: kitchen light switch 3 long_release
+  mode: single
+  trigger:
+  - device_id: d3f35205e883d47866a5707f06b9d143
+    domain: hue
+    platform: device
+    type: long_release
+    subtype: 3
+    unique_id: 05388a73-2902-4547-9771-e1b408ac4e32
+  action:
+  - service: pyscript.press_hue_switch
+    data:
+      remote: d3f35205e883d47866a5707f06b9d143
+

@@ -40,27 +40,21 @@ class YamlDict:
 
 @dataclass
 class Action(YamlDict):
-    brightness: float = None
-    brightness_change: float = None
-    color_temp: float = None
-    color_temp_change: float = None
-    light_names: list = field(default_factory=list)
+    button: int = None
+    press_type: int = None
     remote: str = None
 
     def get_data(self):
         return {
             "data": {
-                "light_names": self.light_names,
-                "brightness": self.brightness,
-                "brightness_change": self.brightness_change,
-                "color_temp": self.color_temp,
-                "color_temp_change": self.color_temp_change,
-                "remote": self.remote
+                "button": self.button,
+                "press_type": self.press_type,
+                "remote": self.remote,
             }
         }
 
     def get_service(self):
-        return {"service": f"pyscript.batched_set_lights"}
+        return {"service": f"pyscript.press_hue_switch"}
 
     def to_dict(self):
         return {
@@ -131,6 +125,7 @@ class Automation(YamlDict):
             **self.header.to_dict(),
             "trigger": list(map(HueTrigger.to_dict, self.triggers)),
             "action": list(map(Action.to_dict, self.actions)),
+
         }
 
 
